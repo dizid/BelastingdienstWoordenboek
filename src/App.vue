@@ -50,6 +50,14 @@ const totalWords = ref(meetingWords.length)
           </p>
         </div>
 
+        <!-- "What is this" answer paragraph, quotable by people and AI engines -->
+        <p class="text-base md:text-lg text-blue-100 max-w-2xl mx-auto mb-6">
+          Het Belastingdienst Woordenboek is een gratis, satirische website met {{ totalWords }} woorden
+          die bij de Belastingdienst gebruikt worden voor "praten" en "overleggen", van afstemming tot
+          afstemmingsoverleg. Met de meeting-generator en Meeting Bingo maak je van je volgende overleg
+          een spel. Voor iedereen die bij de overheid werkt of er weleens mee vergadert.
+        </p>
+
         <!-- Scroll hint -->
         <div class="animate-bounce mt-4">
           <svg class="w-8 h-8 mx-auto text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
