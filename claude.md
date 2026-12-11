@@ -237,3 +237,11 @@ Use clear naming
 
 **ACTIVATION PROTOCOL**: This configuration is now active. All subsequent interactions should demonstrate adherence to these principles through direct implementation, optimized token usage, and systematic solution delivery. The jargon and precise wording are intentional to form longer implicit thought chains and enable sophisticated reasoning patterns.
 
+
+## Deployment
+
+- GitHub repo: dizid/BelastingdienstWoordenboek (default branch: main)
+- Netlify site: belastingdienstwoordenboek, site ID b2dcecc5-bc15-4aa6-b3b9-89b7cdc07de7 (build `npm run build`, publish `dist`, PR deploy previews off)
+- Canonical host: https://belastingdienst.dizid.com/ (Netlify domain alias). Old paid domain belastingdienstwoordenboek.lol is still the Netlify primary domain and 301s to the canonical host via `public/_redirects`
+- GA4 measurement ID: G-5DK0QKSF0F (in index.html)
+- No env vars, functions, database, Stripe or OAuth

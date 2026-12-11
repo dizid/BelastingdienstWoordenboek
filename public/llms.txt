@@ -1,0 +1,15 @@
+# Het Belastingdienst Woordenboek
+
+> A free, satirical Dutch website that collects 128 words the Dutch tax office (Belastingdienst) uses for "talking" and "meeting", with a meeting-name generator and Meeting Bingo. Not affiliated with the Belastingdienst.
+
+Canonical URL: https://belastingdienst.dizid.com/
+Language: Dutch (nl)
+
+## Pages
+
+- [Home](https://belastingdienst.dizid.com/): the full word list, the meeting-name generator, Meeting Bingo and the statistics, all on one page.
+- [Sitemap](https://belastingdienst.dizid.com/sitemap.xml)
+
+## About
+
+- Made by dizid: https://dizid.com/

@@ -12,6 +12,47 @@
     <meta property="og:title" content="Praten - The Belastingdienst Dictionary" />
     <meta property="og:description" content="Satirisch woordenboek van Belastingdienst-jargon voor praten en overleg." />
     <meta property="og:site_name" content="Belastingdienst Woordenboek" />
+    <meta property="og:locale" content="nl_NL" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Praten - The Belastingdienst Dictionary" />
+    <meta name="twitter:description" content="Satirisch woordenboek van Belastingdienst-jargon voor praten en overleg." />
+
+    <!-- Structured data: canonical host is https://belastingdienst.dizid.com/ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://belastingdienst.dizid.com/#website",
+          "url": "https://belastingdienst.dizid.com/",
+          "name": "Het Belastingdienst Woordenboek",
+          "description": "Satirisch woordenboek van Belastingdienst-jargon voor praten en overleg.",
+          "inLanguage": "nl-NL",
+          "publisher": { "@id": "https://dizid.com/#organization" }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://belastingdienst.dizid.com/#app",
+          "url": "https://belastingdienst.dizid.com/",
+          "name": "Het Belastingdienst Woordenboek",
+          "description": "Gratis satirische website met de woorden die de Belastingdienst gebruikt voor praten en overleggen, plus een meeting-generator en Meeting Bingo.",
+          "applicationCategory": "EntertainmentApplication",
+          "operatingSystem": "Any",
+          "inLanguage": "nl-NL",
+          "isAccessibleForFree": true,
+          "isPartOf": { "@id": "https://belastingdienst.dizid.com/#website" },
+          "publisher": { "@id": "https://dizid.com/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://dizid.com/#organization",
+          "name": "dizid",
+          "url": "https://dizid.com/"
+        }
+      ]
+    }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,6 +70,11 @@
   </head>
   <body>
     <div id="app"></div>
+    <!-- Plain-text answer for visitors and crawlers that do not run JavaScript -->
+    <noscript>
+      <h1>Het Belastingdienst Woordenboek</h1>
+      <p>Het Belastingdienst Woordenboek (https://belastingdienst.dizid.com/) is een gratis, satirische website met 128 woorden die bij de Belastingdienst gebruikt worden voor "praten" en "overleggen", van afstemming tot afstemmingsoverleg. Met de meeting-generator en Meeting Bingo maak je van je volgende overleg een spel. Voor iedereen die bij de overheid werkt of er weleens mee vergadert. Niet gelieerd aan de Belastingdienst.</p>
+    </noscript>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
