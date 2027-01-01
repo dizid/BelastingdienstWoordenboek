@@ -91,40 +91,40 @@ const eskimoComparison = {
       <!-- Stats Grid -->
       <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
         <!-- Overleg Count -->
-        <div class="bg-blue-800/50 rounded-xl p-5 text-center">
+        <div class="bg-blue-800/50 rounded-xl p-3 sm:p-5 text-center">
           <p class="text-4xl font-bold text-orange-400">{{ stats.overlegCount }}</p>
           <p class="text-blue-200 text-sm mt-1">woorden met "overleg"</p>
           <p class="text-blue-400 text-xs mt-2">{{ Math.round(stats.overlegCount / stats.total * 100) }}% van totaal</p>
         </div>
 
         <!-- Gesprek Count -->
-        <div class="bg-blue-800/50 rounded-xl p-5 text-center">
+        <div class="bg-blue-800/50 rounded-xl p-3 sm:p-5 text-center">
           <p class="text-4xl font-bold text-green-400">{{ stats.gesprekCount }}</p>
           <p class="text-blue-200 text-sm mt-1">woorden met "gesprek"</p>
           <p class="text-blue-400 text-xs mt-2">{{ Math.round(stats.gesprekCount / stats.total * 100) }}% van totaal</p>
         </div>
 
         <!-- Sessie Count -->
-        <div class="bg-blue-800/50 rounded-xl p-5 text-center">
+        <div class="bg-blue-800/50 rounded-xl p-3 sm:p-5 text-center">
           <p class="text-4xl font-bold text-purple-400">{{ stats.sessieCount }}</p>
           <p class="text-blue-200 text-sm mt-1">woorden met "sessie"</p>
           <p class="text-blue-400 text-xs mt-2">{{ Math.round(stats.sessieCount / stats.total * 100) }}% van totaal</p>
         </div>
 
         <!-- Vergadering Count -->
-        <div class="bg-blue-800/50 rounded-xl p-5 text-center">
+        <div class="bg-blue-800/50 rounded-xl p-3 sm:p-5 text-center">
           <p class="text-4xl font-bold text-pink-400">{{ stats.vergaderingCount }}</p>
           <p class="text-blue-200 text-sm mt-1">woorden met "vergader"</p>
         </div>
 
         <!-- Average Length -->
-        <div class="bg-blue-800/50 rounded-xl p-5 text-center">
+        <div class="bg-blue-800/50 rounded-xl p-3 sm:p-5 text-center">
           <p class="text-4xl font-bold text-cyan-400">{{ stats.avgLength }}</p>
           <p class="text-blue-200 text-sm mt-1">gemiddelde woordlengte</p>
         </div>
 
         <!-- Compound Words -->
-        <div class="bg-blue-800/50 rounded-xl p-5 text-center">
+        <div class="bg-blue-800/50 rounded-xl p-3 sm:p-5 text-center">
           <p class="text-4xl font-bold text-yellow-400">{{ stats.compoundWords }}</p>
           <p class="text-blue-200 text-sm mt-1">samengestelde termen</p>
         </div>

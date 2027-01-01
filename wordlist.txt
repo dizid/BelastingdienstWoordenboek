@@ -58,7 +58,7 @@
   "Koffieoverleg",
   "Kwaliteitsborging",
   "Laagoverleg",
-  "Lokatieoverleg",
+  "Locatieoverleg",
   "Lunchbijeenkomst",
   "Matchingsgesprekken",
   "Meeting",

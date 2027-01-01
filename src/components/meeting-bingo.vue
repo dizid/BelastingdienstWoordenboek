@@ -146,7 +146,8 @@ onMounted(() => {
               'cursor-default': index === 12
             }"
           >
-            <span class="break-words hyphens-auto" :class="{ 'text-lg': index === 12 }">
+            <!-- Free space keeps its line break and is never hyphenated -->
+            <span :class="index === 12 ? 'whitespace-pre-line md:text-lg' : 'break-words hyphens-auto'">
               {{ word }}
             </span>
           </button>
