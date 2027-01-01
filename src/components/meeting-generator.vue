@@ -140,7 +140,8 @@ const currentDefinition = computed(() => {
         <!-- Header with meeting name -->
         <div class="bg-gradient-to-r from-blue-900 to-blue-700 p-6 text-white">
           <p class="text-sm uppercase tracking-wider opacity-75 mb-2">Uw meeting type is:</p>
-          <h2 class="text-3xl md:text-4xl font-bold font-display">
+          <!-- Long Dutch compounds must wrap on narrow phones -->
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold font-display break-words hyphens-auto">
             {{ currentWord }}
           </h2>
         </div>
@@ -155,14 +156,14 @@ const currentDefinition = computed(() => {
         <!-- Stats Grid -->
         <div v-if="meetingStats" class="p-6 grid grid-cols-2 md:grid-cols-4 gap-4">
           <!-- Duration -->
-          <div class="text-center p-4 bg-blue-50 rounded-lg">
+          <div class="text-center p-2 sm:p-4 bg-blue-50 rounded-lg">
             <div class="text-3xl mb-1">⏱️</div>
             <div class="text-2xl font-bold text-blue-900">{{ meetingStats.duration }}</div>
             <div class="text-xs text-gray-500 uppercase">Geschatte duur</div>
           </div>
 
           <!-- Coffee -->
-          <div class="text-center p-4 bg-amber-50 rounded-lg">
+          <div class="text-center p-2 sm:p-4 bg-amber-50 rounded-lg">
             <div class="text-3xl mb-1">
               <span v-for="n in meetingStats.coffeeCups" :key="n">☕</span>
             </div>
@@ -171,7 +172,7 @@ const currentDefinition = computed(() => {
           </div>
 
           <!-- Bureaucracy Level -->
-          <div class="text-center p-4 bg-red-50 rounded-lg">
+          <div class="text-center p-2 sm:p-4 bg-red-50 rounded-lg">
             <div class="text-3xl mb-1">
               <span v-for="n in meetingStats.bureaucracyLevel" :key="n" class="inline-block" :style="{ animationDelay: `${n * 0.1}s` }">📋</span>
             </div>
@@ -180,7 +181,7 @@ const currentDefinition = computed(() => {
           </div>
 
           <!-- Attendees -->
-          <div class="text-center p-4 bg-green-50 rounded-lg">
+          <div class="text-center p-2 sm:p-4 bg-green-50 rounded-lg">
             <div class="text-3xl mb-1">👥</div>
             <div class="text-2xl font-bold text-green-900">{{ meetingStats.attendees }}</div>
             <div class="text-xs text-gray-500 uppercase">Deelnemers</div>
